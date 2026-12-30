@@ -19,7 +19,7 @@
     "cross-env": "^7.0.3",
     "cssnano": "^5.0.6",
     "eleventy-plugin-lazyimages": "github:jeroenjanssens/eleventy-plugin-lazyimages",
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.7.0",
     "js-yaml": "^3.14.1",
     "jsdom": "^16.6.0",
     "luxon": "^1.27.0",
